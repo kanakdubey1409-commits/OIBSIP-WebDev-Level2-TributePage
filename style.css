@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263238;
+    line-height: 1.7;
+    background: #f8f6f0;
+}
+
+/* Hero section */
+.hero {
+    background: #102a43;
+    color: white;
+    min-height: 650px;
+    padding: 25px 9%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #496579;
+    padding-bottom: 18px;
+}
+
+nav h2 {
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+}
+
+nav span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 65px 0;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.tag,
+.section-tag {
+    color: #d6a84f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.subtitle {
+    color: #d5e0e8;
+    font-size: 18px;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6a84f;
+    color: #102a43;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #f0c66e;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 370px;
+    height: 420px;
+    object-fit: cover;
+    object-position: top;
+    border: 7px solid #d6a84f;
+    border-radius: 180px 180px 15px 15px;
+}
+
+/* Biography */
+.biography {
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.biography h2,
+.timeline h2,
+.legacy h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #102a43;
+    margin: 12px 0 30px;
+}
+
+.bio-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+}
+
+.bio-content p {
+    margin-bottom: 18px;
+    color: #52616b;
+    font-size: 16px;
+}
+
+/* Timeline */
+.timeline {
+    background: #e9e3d5;
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.timeline-list {
+    max-width: 750px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 25px;
+    padding: 22px;
+    margin-bottom: 15px;
+    background: white;
+    border-left: 5px solid #d6a84f;
+    border-radius: 6px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.timeline-item span {
+    min-width: 75px;
+    font-weight: bold;
+    color: #b17b21;
+}
+
+.timeline-item h3 {
+    color: #102a43;
+}
+
+.timeline-item p {
+    color: #65727b;
+}
+
+/* Quote */
+.quote {
+    background: #102a43;
+    color: white;
+    padding: 85px 12%;
+    text-align: center;
+}
+
+.quote blockquote {
+    max-width: 850px;
+    margin: 25px auto;
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 4vw, 36px);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.quote-author {
+    color: #d6a84f;
+    font-weight: bold;
+}
+
+/* Legacy */
+.legacy {
+    padding: 70px 12%;
+    text-align: center;
+}
+
+.legacy p {
+    max-width: 700px;
+    margin: auto;
+    color: #52616b;
+}
+
+footer {
+    background: #091d2d;
+    color: #d5e0e8;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer a {
+    color: #e6bd69;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    .hero {
+        padding: 20px 6%;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 0;
+    }
+
+    .subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        max-width: 290px;
+        height: 350px;
+    }
+
+    .biography,
+    .timeline,
+    .quote,
+    .legacy {
+        padding: 55px 7%;
+    }
+
+    .biography h2,
+    .timeline h2,
+    .legacy h2 {
+        font-size: 29px;
+    }
+
+    .timeline-item {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    nav span {
+        font-size: 10px;
+    }
+}
